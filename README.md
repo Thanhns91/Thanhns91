@@ -13,7 +13,7 @@
 
 ### 🌱 Một chút về mình
 
-**AHBI** là dự án thực tế của một công ty nông nghiệp. Những thửa ruộng trên banner là một chi tiết nhỏ dành cho dự án này.
+**AHBI** là dự án thực tế trong lĩnh vực nông nghiệp. Những thửa ruộng trên banner là một chi tiết nhỏ dành cho dự án này. [Ghé thăm Trung tâm Ươm tạo Doanh nghiệp Nông nghiệp Công nghệ cao (ABI) →](https://abi.com.vn/)
 
 Trong các repo công khai, bạn có thể thử hai cách mình làm việc với dữ liệu: tra cứu một con số trên dashboard, hoặc tìm đúng nguồn để trả lời một câu hỏi nối tiếp trong hội thoại.
 
