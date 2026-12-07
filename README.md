@@ -17,6 +17,13 @@
 
 Trong các repo công khai, bạn có thể thử hai cách mình làm việc với dữ liệu: tra cứu một con số trên dashboard, hoặc tìm đúng nguồn để trả lời một câu hỏi nối tiếp trong hội thoại.
 
+### 🎓 Kinh nghiệm & hoạt động
+
+**Trợ giảng · Khóa học AI MODERN**  
+Mình hướng dẫn học viên thực hành *vibe coding*: mô tả ý tưởng cho AI, chạy thử mã và điều chỉnh kết quả. Học viên cũng học cách tổ chức thư mục dự án, viết hướng dẫn bằng Markdown và dùng lại các hướng dẫn đó dưới dạng *skill* cho AI.
+
+**Cộng tác viên · SEAL Hackathon Fall 2026 (FPT)**
+
 ### 🛰️ Dự án có thể khám phá
 
 | Dự án | Điểm bắt đầu |
