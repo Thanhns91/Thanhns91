@@ -1,14 +1,41 @@
-# Chào bạn, mình là ThanhNS 👋
+<p align="center">
+  <img src="./assets/night-flight.svg" width="100%" alt="ThanhNS · Máy bay giấy bay qua ruộng bậc thang dưới ánh trăng" />
+</p>
 
-## AHBI · Nông nghiệp
+<p align="center"><strong>Chào bạn, mình là Thanh 👋</strong><br/>Ở đây có những dự án về nông nghiệp, dữ liệu và trợ lý hội thoại của mình.</p>
 
-AHBI là một dự án thực tế của một công ty nông nghiệp.
+<p align="center">
+  <a href="https://github.com/Thanhns91?tab=followers"><img src="https://img.shields.io/github/followers/Thanhns91?label=Followers&amp;style=flat-square&amp;color=ddbd7c&amp;labelColor=22343c" alt="Số người theo dõi" /></a>
+  <a href="https://github.com/Thanhns91?tab=repositories"><img src="https://img.shields.io/github/stars/Thanhns91?label=Stars&amp;style=flat-square&amp;color=7cab93&amp;labelColor=22343c" alt="Số sao trên GitHub" /></a>
+</p>
 
-## Khám phá mã nguồn
+---
 
-| Dự án | Bạn có thể khám phá gì? |
+### 🌱 Một chút về mình
+
+**AHBI** là dự án thực tế của một công ty nông nghiệp. Những thửa ruộng trên banner là một chi tiết nhỏ dành cho dự án này.
+
+Trong các repo công khai, bạn có thể thử hai cách mình làm việc với dữ liệu: tra cứu một con số trên dashboard, hoặc tìm đúng nguồn để trả lời một câu hỏi nối tiếp trong hội thoại.
+
+### 🛰️ Dự án có thể khám phá
+
+| Dự án | Điểm bắt đầu |
 | --- | --- |
-| [AI Response Engine](https://github.com/Thanhns91/social-responder-track-2-ai-response-engine) | Cách một trợ lý tra lịch chiếu và giá gói theo thời điểm người xem hỏi, rồi dẫn nguồn cho câu trả lời. |
-| [GDP Dashboard](https://github.com/Thanhns91/gdp-dashboard) | Một ứng dụng mẫu dùng Python và Streamlit để khám phá dữ liệu GDP của các quốc gia. |
+| [AI Response Engine](https://github.com/Thanhns91/social-responder-track-2-ai-response-engine) | Sau một câu hỏi về phim, thử hỏi tiếp **“Tập đó chiếu lúc nào?”** để xem trợ lý dùng ngữ cảnh và tra lịch theo thời điểm hỏi. |
+| [GDP Dashboard](https://github.com/Thanhns91/gdp-dashboard) | Mở ứng dụng mẫu viết bằng **Streamlit** để khám phá GDP của các quốc gia. |
 
-Nếu bạn muốn bắt đầu từ một ví dụ về xử lý hội thoại, hãy thử câu hỏi nối tiếp “Tập đó chiếu lúc nào?” trong **AI Response Engine**. Phần thú vị là cách trợ lý xác định “tập đó” từ câu hỏi trước.
+### 🧰 Ngôn ngữ & công cụ
+
+<p>
+  <img src="./assets/python.svg" alt="Python" />
+  <img src="./assets/javascript.svg" alt="JavaScript" />
+  <img src="./assets/streamlit.svg" alt="Streamlit" />
+  <img src="./assets/sqlite.svg" alt="SQLite" />
+  <img src="./assets/git.svg" alt="Git" />
+</p>
+
+### 📊 Hoạt động trên GitHub
+
+<a href="https://github.com/Thanhns91?tab=overview"><img src="./assets/activity.svg" width="100%" alt="Lịch GitHub đến ngày 07/12/2026: 35 ngày có đóng góp, 9 repo công khai." /></a>
+
+[Xem tất cả repository →](https://github.com/Thanhns91?tab=repositories)
