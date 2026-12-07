@@ -26,11 +26,42 @@ Trong các repo công khai, bạn có thể thử hai cách mình làm việc v�
 
 ### 🧰 Ngôn ngữ & công cụ
 
+**Ngôn ngữ**
+
 <p>
-  <img src="./assets/python.svg" alt="Python" />
   <img src="./assets/javascript.svg" alt="JavaScript" />
+  <img src="./assets/python.svg" alt="Python" />
+  <img src="./assets/typescript.svg" alt="TypeScript" />
+  <img src="./assets/html5.svg" alt="HTML5" />
+  <img src="./assets/css.svg" alt="CSS" />
+</p>
+
+**Frontend**
+
+<p>
+  <img src="./assets/react.svg" alt="React" />
+  <img src="./assets/nextdotjs.svg" alt="Next.js" />
+  <img src="./assets/vite.svg" alt="Vite" />
+  <img src="./assets/tailwindcss.svg" alt="Tailwind CSS" />
+</p>
+
+**Backend**
+
+<p>
+  <img src="./assets/nodedotjs.svg" alt="Node.js" />
+  <img src="./assets/express.svg" alt="Express" />
+  <img src="./assets/nestjs.svg" alt="NestJS" />
+  <img src="./assets/fastapi.svg" alt="FastAPI" />
+</p>
+
+**Dữ liệu & công cụ**
+
+<p>
+  <img src="./assets/mysql.svg" alt="MySQL" />
+  <img src="./assets/firebase.svg" alt="Firebase" />
   <img src="./assets/streamlit.svg" alt="Streamlit" />
-  <img src="./assets/sqlite.svg" alt="SQLite" />
+  <img src="./assets/pandas.svg" alt="pandas" />
+  <img src="./assets/docker.svg" alt="Docker" />
   <img src="./assets/git.svg" alt="Git" />
 </p>
 
